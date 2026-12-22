@@ -1,0 +1,6 @@
+.harness*/
+.tapnow*/
+__pycache__/
+outputs/
+.env*
+.DS_Store
